@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.idea/
+.DS_Store
+*.h5
+*.keras
+results/
+*.csv
+*.log
+*.png
+!docs/*.png
+Miniconda3-*.sh
+nohup.out
